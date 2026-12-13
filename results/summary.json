@@ -1,0 +1,61 @@
+{
+  "rows": 1500,
+  "attrition_rate": 0.2273,
+  "leavers": 341,
+  "attrition_by_department": {
+    "Engineering": {
+      "attrition_rate": 0.2273,
+      "employees": 440
+    },
+    "Finance": {
+      "attrition_rate": 0.208,
+      "employees": 125
+    },
+    "HR": {
+      "attrition_rate": 0.2344,
+      "employees": 128
+    },
+    "Marketing": {
+      "attrition_rate": 0.1571,
+      "employees": 140
+    },
+    "Operations": {
+      "attrition_rate": 0.1818,
+      "employees": 231
+    },
+    "Sales": {
+      "attrition_rate": 0.2713,
+      "employees": 247
+    },
+    "Support": {
+      "attrition_rate": 0.2857,
+      "employees": 189
+    }
+  },
+  "highest_attrition_department": "Support",
+  "lowest_attrition_department": "Marketing",
+  "attrition_by_overtime": {
+    "No": 0.1817,
+    "Yes": 0.3462
+  },
+  "attrition_by_satisfaction": {
+    "1": 0.386,
+    "2": 0.3178,
+    "3": 0.2293,
+    "4": 0.1818,
+    "5": 0.132
+  },
+  "mean_tenure_leavers_years": 4.69,
+  "mean_tenure_stayers_years": 6.06,
+  "cv_roc_auc": 0.6178,
+  "test_roc_auc": 0.6441,
+  "test_accuracy": 0.7567,
+  "top_features": {
+    "tenure_years": 0.2834,
+    "job_satisfaction": 0.1265,
+    "age_band_25-34": 0.0354,
+    "age_band_35-44": 0.0334,
+    "age_band_18-24": 0.0298,
+    "salary_band_Under \u00a330k": 0.028
+  }
+}
